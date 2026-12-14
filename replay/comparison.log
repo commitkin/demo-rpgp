@@ -1,0 +1,74 @@
+Commitkin production App 2043789 · commitkin/demo-flate2 PR 1 · check 151349263967
+Base             ada3a5373f132492c8bb53e5ab6c86c2db04c954
+Head             ba2340e2ecf62f23a3b0b532fa612453d210065f
+Proposed merge   90acc58d59a56fcb075e95506977eb17ffa549b5
+Consumer         commitkin/demo-rpgp 59a7adff1119798bdc14e1ed2dfe80829b087445
+Command          cargo test --test message_test test_compression_quine -- --exact
+Verification     Actions run 49198040955
+Comparison       Actions run 49198225470
+Selected workflow output in execution order (base, proposed merge, repeat).
+Timestamps, setup progress and Cargo compiler progress omitted.
+
+Digest: sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85
+   Packaging flate2 v1.1.10 (/work)
+    Packaged 61 files, 321.4KiB (73.8KiB compressed)
+     Locking 1 package to highest compatible version
+      Adding flate2 v1.1.10 (/tmp/commitkin-crate)
+a84dee5a777c04a89bf9dacbff24279c7fda8a83f5186567a8a93c12a1bfe2bc  /inputs/change.crate
+c8c48f0ce64e534fb6210eec7d2acf7cd9419fef97da43582c5350dbc49316e5  /tmp/commitkin-crate/src/zio.rs
+7e7ca319385e8c0dcecd805d627dc630b0b78b09905de1f7e45fdf5134bb6f84  Cargo.lock
+d1ea93dbb39b8c3098ac5d7f23fd39644e15e839fb31f9be1ba506104a4f17de  tests/quine.out
+f9bc106795271781cd37c11d15d3ee3e4cb934f0b79f121266cafb9659e9ba12  tests/message_test.rs
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+pgp 0.21.1 /work/Cargo.toml ['bzip2', 'default']
+flate2 1.1.10 /tmp/commitkin-crate/Cargo.toml ['any_impl', 'any_zlib', 'zlib-rs']
+zlib-rs 0.6.8 /opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zlib-rs-0.6.8/Cargo.toml ['rust-allocator', 'std']
+COMMITKIN_PACKAGE {"artifact": "a84dee5a777c04a89bf9dacbff24279c7fda8a83f5186567a8a93c12a1bfe2bc", "installed": "a84dee5a777c04a89bf9dacbff24279c7fda8a83f5186567a8a93c12a1bfe2bc", "dependencies": "53ec1a7a805371e21c62c49a6254c974d3cdc62e4b2dd16590f076a8f5a69754", "selected_version": "1.1.10"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"passed": 1, "failures": []}
+   Packaging flate2 v1.1.10 (/work)
+    Packaged 61 files, 321.9KiB (73.9KiB compressed)
+     Locking 1 package to highest compatible version
+      Adding flate2 v1.1.10 (/tmp/commitkin-crate)
+7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a  /inputs/change.crate
+95978679f98dd4ea934e08f56068dbc145c20e21044f953c62f95f26961aa342  /tmp/commitkin-crate/src/zio.rs
+7e7ca319385e8c0dcecd805d627dc630b0b78b09905de1f7e45fdf5134bb6f84  Cargo.lock
+d1ea93dbb39b8c3098ac5d7f23fd39644e15e839fb31f9be1ba506104a4f17de  tests/quine.out
+f9bc106795271781cd37c11d15d3ee3e4cb934f0b79f121266cafb9659e9ba12  tests/message_test.rs
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+pgp 0.21.1 /work/Cargo.toml ['bzip2', 'default']
+flate2 1.1.10 /tmp/commitkin-crate/Cargo.toml ['any_impl', 'any_zlib', 'zlib-rs']
+zlib-rs 0.6.8 /opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zlib-rs-0.6.8/Cargo.toml ['rust-allocator', 'std']
+COMMITKIN_PACKAGE {"artifact": "7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a", "installed": "7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a", "dependencies": "53ec1a7a805371e21c62c49a6254c974d3cdc62e4b2dd16590f076a8f5a69754", "selected_version": "1.1.10"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"passed": 0, "failures": ["message_test::test_compression_quine \u00b7 thread 'test_compression_quine' panicked at tests/message_test.rs:420:36:\ncalled `Result::unwrap()` on an `Err` value: IO { source: Custom { kind: UnexpectedEof, error: \"incomplete deflate stream\" }, backtrace: None }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"]}
+7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a  /inputs/change.crate
+95978679f98dd4ea934e08f56068dbc145c20e21044f953c62f95f26961aa342  /tmp/commitkin-crate/src/zio.rs
+7e7ca319385e8c0dcecd805d627dc630b0b78b09905de1f7e45fdf5134bb6f84  Cargo.lock
+d1ea93dbb39b8c3098ac5d7f23fd39644e15e839fb31f9be1ba506104a4f17de  tests/quine.out
+f9bc106795271781cd37c11d15d3ee3e4cb934f0b79f121266cafb9659e9ba12  tests/message_test.rs
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+pgp 0.21.1 /work/Cargo.toml ['bzip2', 'default']
+flate2 1.1.10 /tmp/commitkin-crate/Cargo.toml ['any_impl', 'any_zlib', 'zlib-rs']
+zlib-rs 0.6.8 /opt/commitkin/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zlib-rs-0.6.8/Cargo.toml ['rust-allocator', 'std']
+COMMITKIN_PACKAGE {"artifact": "7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a", "installed": "7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a", "dependencies": "53ec1a7a805371e21c62c49a6254c974d3cdc62e4b2dd16590f076a8f5a69754", "selected_version": "1.1.10"}
+COMMITKIN_TEST_START
+COMMITKIN_RESULTS {"passed": 0, "failures": ["message_test::test_compression_quine \u00b7 thread 'test_compression_quine' panicked at tests/message_test.rs:420:36:\ncalled `Result::unwrap()` on an `Err` value: IO { source: Custom { kind: UnexpectedEof, error: \"incomplete deflate stream\" }, backtrace: None }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"]}

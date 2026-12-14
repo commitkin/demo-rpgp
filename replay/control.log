@@ -1,0 +1,39 @@
+Separate rPGP #890 test-only control · commitkin/demo-rpgp Actions run 49198015182
+Selected output with timestamps, pull progress and compiler progress omitted.
+
+Consumer 59a7adff1119798bdc14e1ed2dfe80829b087445
+Digest: sha256:e8e9a26557403bec5a37ba8b0c3f57ec0992f984ade7dee820071ab418a86b85
+flate2 demo head ba2340e2ecf62f23a3b0b532fa612453d210065f
+b0d46c04051073a87941ed12b62aef6a6feccb973ff3282d8f38038c9d415997  Cargo.toml
+01171c64ac8a5be2573c844c8ff9774e80bfbef01c09ebf8bc4771c6dd43255b  Cargo.lock
+f9bc106795271781cd37c11d15d3ee3e4cb934f0b79f121266cafb9659e9ba12  tests/message_test.rs
+d1ea93dbb39b8c3098ac5d7f23fd39644e15e839fb31f9be1ba506104a4f17de  tests/quine.out
+   Packaging flate2 v1.1.10 (/tmp/producer)
+    Packaged 61 files, 321.9KiB (73.9KiB compressed)
+/inputs/change.crate: OK
+     Locking 1 package to highest compatible version
+      Adding flate2 v1.1.10 (/tmp/commitkin-crate)
+patching file tests/message_test.rs
+tests/message_test.rs: OK
+7ad9711caa6c237e87cbf2a51abbc89eefae5e88f054c637b804b7866286af7a  /inputs/change.crate
+95978679f98dd4ea934e08f56068dbc145c20e21044f953c62f95f26961aa342  /tmp/commitkin-crate/src/zio.rs
+7e7ca319385e8c0dcecd805d627dc630b0b78b09905de1f7e45fdf5134bb6f84  Cargo.lock
+d1ea93dbb39b8c3098ac5d7f23fd39644e15e839fb31f9be1ba506104a4f17de  tests/quine.out
+0a86292593ab945a0b3401b0784155862ea9c990f1afa00e9bb998ae4ddb1e24  tests/message_test.rs
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+pgp 0.21.1 /work/Cargo.toml ['bzip2', 'default']
+flate2 1.1.10 /tmp/commitkin-crate/Cargo.toml ['any_impl', 'any_zlib', 'zlib-rs']
+zlib-rs 0.6.8 /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zlib-rs-0.6.8/Cargo.toml ['rust-allocator', 'std']
++ cargo test --frozen --config /tmp/commitkin-patch.toml --test message_test test_compression_quine -- --exact --format pretty --color never
+     Running tests/message_test.rs (target/debug/build/pgp/9cc41de92cef0ef8/out/message_test-9cc41de92cef0ef8)
+
+running 1 test
+test test_compression_quine ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 71 filtered out; finished in 0.00s
