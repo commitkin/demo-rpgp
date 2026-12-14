@@ -1,0 +1,13 @@
+name: Separate rPGP control
+on: workflow_dispatch
+permissions: {}
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run the rPGP test adjustment with the same flate2 candidate
+        run: |
+          set -eo pipefail
+          echo "Consumer $GITHUB_SHA"
+          curl -fsSL "https://codeload.github.com/$GITHUB_REPOSITORY/tar.gz/$GITHUB_SHA" | tar xz --strip-components=1
+          docker run --rm -v "$PWD:/work" -w /work rust:1.100.1-bookworm bash replay/control.sh
